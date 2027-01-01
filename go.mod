@@ -1,3 +1,5 @@
 module github.com/knieriem/numbertext
 
-require golang.org/x/text v0.3.8
+go 1.27.0
+
+require golang.org/x/text v0.39.0
